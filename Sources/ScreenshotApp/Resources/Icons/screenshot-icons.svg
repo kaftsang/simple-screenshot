@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <symbol id="app-status" viewBox="0 0 24 24">
+    <path d="M6.5 8.5 L6.5 7 C6.5 6.17 7.17 5.5 8 5.5 L9.5 5.5 M14.5 5.5 L16 5.5 C16.83 5.5 17.5 6.17 17.5 7 L17.5 8.5 M17.5 15.5 L17.5 17 C17.5 17.83 16.83 18.5 16 18.5 L14.5 18.5 M9.5 18.5 L8 18.5 C7.17 18.5 6.5 17.83 6.5 17 L6.5 15.5" stroke-width="1.85"/>
+    <path d="M9.25 12 L14.75 12 M12 9.25 L12 14.75" stroke-width="1.7"/>
+    <path d="M8.8 8.8 L15.2 8.8 L15.2 15.2 L8.8 15.2 Z" stroke-width="1.35"/>
+  </symbol>
+  <symbol id="rectangle" viewBox="0 0 24 24">
+    <path d="M7.2 8 L16.8 8 C17.46 8 18 8.54 18 9.2 L18 14.8 C18 15.46 17.46 16 16.8 16 L7.2 16 C6.54 16 6 15.46 6 14.8 L6 9.2 C6 8.54 6.54 8 7.2 8 Z" stroke-width="1.75"/>
+    <path d="M8.2 10 L15.8 10" stroke-width="1.2"/>
+  </symbol>
+  <symbol id="ellipse" viewBox="0 0 24 24">
+    <path d="M6.7 12 C6.7 9.07 9.07 6.7 12 6.7 C14.93 6.7 17.3 9.07 17.3 12 C17.3 14.93 14.93 17.3 12 17.3 C9.07 17.3 6.7 14.93 6.7 12 Z" stroke-width="1.75"/>
+    <path d="M9.2 9.9 C9.95 9.25 10.9 8.9 12 8.9" stroke-width="1.2"/>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 24 24">
+    <path d="M7 17 L17 7" stroke-width="2.05"/>
+    <path d="M11.2 7 L17 7 L17 12.8" stroke-width="2.05"/>
+  </symbol>
+  <symbol id="line" viewBox="0 0 24 24">
+    <path d="M7 17 L17 7" stroke-width="2.05"/>
+    <path d="M7 17 L8.8 17 M15.2 7 L17 7" stroke-width="1.4"/>
+  </symbol>
+  <symbol id="mosaic" viewBox="0 0 24 24">
+    <path d="M6.5 6.5 L10.4 6.5 L10.4 10.4 L6.5 10.4 Z M13.6 6.5 L17.5 6.5 L17.5 10.4 L13.6 10.4 Z M6.5 13.6 L10.4 13.6 L10.4 17.5 L6.5 17.5 Z M13.6 13.6 L17.5 13.6 L17.5 17.5 L13.6 17.5 Z" stroke-width="1.55"/>
+    <path d="M10.4 10.4 L13.6 10.4 L13.6 13.6 L10.4 13.6 Z" stroke-width="1.55"/>
+  </symbol>
+  <symbol id="text" viewBox="0 0 24 24">
+    <path d="M7.2 7.6 L16.8 7.6 M12 7.6 L12 16.6 M9.5 16.6 L14.5 16.6" stroke-width="1.85"/>
+    <path d="M8.1 7.6 L8.1 9.7 M15.9 7.6 L15.9 9.7" stroke-width="1.4"/>
+  </symbol>
+  <symbol id="copy" viewBox="0 0 24 24">
+    <path d="M8.2 8.4 L14.7 8.4 C15.42 8.4 16 8.98 16 9.7 L16 17 C16 17.72 15.42 18.3 14.7 18.3 L8.2 18.3 C7.48 18.3 6.9 17.72 6.9 17 L6.9 9.7 C6.9 8.98 7.48 8.4 8.2 8.4 Z" stroke-width="1.65"/>
+    <path d="M10.3 5.7 L16.1 5.7 C16.82 5.7 17.4 6.28 17.4 7 L17.4 14.6" stroke-width="1.65"/>
+  </symbol>
+  <symbol id="save" viewBox="0 0 24 24">
+    <path d="M12 5.6 L12 13.4 M8.7 10.1 L12 13.4 L15.3 10.1" stroke-width="1.95"/>
+    <path d="M7.1 16.3 L7.1 17.5 C7.1 18.22 7.68 18.8 8.4 18.8 L15.6 18.8 C16.32 18.8 16.9 18.22 16.9 17.5 L16.9 16.3" stroke-width="1.65"/>
+    <path d="M8.5 15.5 L15.5 15.5" stroke-width="1.45"/>
+  </symbol>
+  <symbol id="ocr" viewBox="0 0 24 24">
+    <path d="M7.2 9.2 L7.2 7.8 C7.2 7.47 7.47 7.2 7.8 7.2 L9.2 7.2 M14.8 7.2 L16.2 7.2 C16.53 7.2 16.8 7.47 16.8 7.8 L16.8 9.2 M7.2 14.8 L7.2 16.2 C7.2 16.53 7.47 16.8 7.8 16.8 L9.2 16.8 M14.8 16.8 L16.2 16.8 C16.53 16.8 16.8 16.53 16.8 16.2 L16.8 14.8" stroke-width="1.65"/>
+    <path d="M9 10 L15 10 M9 12 L15 12 M10.3 14 L13.7 14" stroke-width="1.45"/>
+  </symbol>
+  <symbol id="pin" viewBox="0 0 24 24">
+    <path d="M13.4 5.7 L18.3 10.6 L16.2 12.7 L17.55 16.55 L16.55 17.55 L12.7 16.2 L10.6 18.3 L5.7 13.4 L7.8 11.3 L6.45 7.45 L7.45 6.45 L11.3 7.8 Z" stroke-width="1.65"/>
+    <path d="M10.3 13.7 L7 17" stroke-width="1.7"/>
+    <path d="M10.6 9.4 L14.6 13.4" stroke-width="1.25"/>
+  </symbol>
+</svg>
